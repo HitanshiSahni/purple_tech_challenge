@@ -1,0 +1,13 @@
+# Ignore heavy CCTV video files
+*.mp4
+*.avi
+CCTV Footage/
+
+# Ignore Python caches and virtual environments
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Ignore Docker data volumes if any
+.docker/
